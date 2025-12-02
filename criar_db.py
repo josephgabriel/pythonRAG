@@ -11,20 +11,20 @@ PASTA_BASE = "base"
 CAMINHO_DB = "db"
 
 def criar_db():
-    print("🔍 Carregando documentos...")
+    print("Carregando documentos...")
     documentos = carregar_documentos()
 
     if not documentos:
-        print("⚠️ Nenhum PDF encontrado na pasta 'base/'.")
+        print("Nenhum PDF encontrado na pasta 'base/'.")
         return
 
-    print(f"📄 {len(documentos)} documentos carregados.")
+    print(f"{len(documentos)} documentos carregados.")
 
-    print("✂️ Dividindo documentos em chunks...")
+    print(" Dividindo documentos em chunks...")
     chunks = dividir_chunks(documentos)
-    print(f"📦 Total de chunks gerados: {len(chunks)}")
+    print(f"Total de chunks gerados: {len(chunks)}")
 
-    print("🧠 Vetorizando chunks e criando base Chroma...")
+    print("Vetorizando chunks e criando base Chroma...")
     vetorizar_chunks(chunks)
 
 def carregar_documentos():
@@ -58,7 +58,7 @@ def vetorizar_chunks(chunks):
         print("✅ Banco de dados criado com sucesso!")
 
     except Exception as e:
-        print("\n❌ ERRO AO CRIAR O BANCO DE DADOS!")
+        print("\nERRO AO CRIAR O BANCO DE DADOS!")
         print("Mensagem do erro:", e)
         print("\nDicas:")
         print("• Verifique sua OPENAI_API_KEY no arquivo .env")
