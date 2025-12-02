@@ -2,9 +2,7 @@ Criei uma aplicação onde posso fazer perguntas e o sistema responde usando ape
 
 
 
-O que já implementei:
-
-
+***O que já implementei:***
 
 - Carregamento automático de PDFs
 
@@ -18,11 +16,7 @@ O que já implementei:
 
 - Tratamento de relevância e lógica para evitar alucinações
 
-
-
-Tecnologias que utilizei:
-
-
+***Tecnologias que utilizei:***
 
 Python
 
@@ -33,4 +27,6 @@ ChromaDB
 OpenAI Embeddings
 
 dotenv
+
+![Uploading image.png…]()
 
