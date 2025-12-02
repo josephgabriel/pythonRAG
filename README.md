@@ -28,5 +28,3 @@ OpenAI Embeddings
 
 dotenv
 
-![Uploading image.png…]()
-
